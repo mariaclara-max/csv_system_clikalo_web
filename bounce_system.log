@@ -1,0 +1,77 @@
+2026-05-08 16:33:17,064 | INFO | root | Procesando CompostelaTour_01
+2026-05-08 16:33:17,094 | INFO | internal_processor | Internal total guardado: 1 registros
+2026-05-08 16:33:17,097 | INFO | internal_processor | No hay mensajes INTERNAL filtrados
+2026-05-08 16:33:17,098 | INFO | processor | bounce-stats-rn044ha30xfd5-2026-05-08-01-14-41.csv procesado
+2026-05-08 16:33:17,107 | INFO | internal_processor | Internal total guardado: 33 registros
+2026-05-08 16:33:17,110 | INFO | internal_processor | Internal filtrado guardado: 32 registros
+2026-05-08 16:33:17,110 | INFO | processor | bounce-stats-tx083lbd7h525-2026-05-08-01-14-27.csv procesado
+2026-05-08 16:33:17,118 | INFO | internal_processor | Internal total guardado: 33 registros
+2026-05-08 16:33:17,121 | INFO | internal_processor | Internal filtrado guardado: 32 registros
+2026-05-08 16:33:17,122 | INFO | processor | bounce-stats-cf592kw21t561-2026-05-08-01-14-18.csv procesado
+2026-05-08 16:33:17,122 | INFO | root | Procesando CompostelaTour_02
+2026-05-08 16:33:17,126 | INFO | internal_processor | No hay registros INTERNAL
+2026-05-08 16:33:17,126 | INFO | processor | bounce-stats-yd9982efxt9be-2026-05-08-01-09-34.csv procesado
+2026-05-08 16:33:17,127 | INFO | root | Procesando Santiago_viaggi_01
+2026-05-08 16:33:17,133 | INFO | internal_processor | Internal total guardado: 21 registros
+2026-05-08 16:33:17,135 | INFO | internal_processor | Internal filtrado guardado: 20 registros
+2026-05-08 16:33:17,135 | INFO | processor | bounce-stats-kl5826dqyg4f7-2026-05-08-01-16-47.csv procesado
+2026-05-08 16:33:17,141 | INFO | internal_processor | Internal total guardado: 23 registros
+2026-05-08 16:33:17,144 | INFO | internal_processor | Internal filtrado guardado: 22 registros
+2026-05-08 16:33:17,145 | INFO | processor | bounce-stats-vo8361brzc5ec-2026-05-08-01-17-01.csv procesado
+2026-05-08 16:33:17,150 | INFO | internal_processor | Internal total guardado: 23 registros
+2026-05-08 16:33:17,153 | INFO | internal_processor | Internal filtrado guardado: 22 registros
+2026-05-08 16:33:17,153 | INFO | processor | bounce-stats-tn270lw647294-2026-05-08-01-17-08.csv procesado
+2026-05-08 16:33:17,156 | INFO | internal_processor | No hay registros INTERNAL
+2026-05-08 16:33:17,156 | INFO | processor | bounce-stats-mh10053z1f743-2026-05-08-01-16-55.csv procesado
+2026-05-08 16:33:17,157 | INFO | root | Procesando Santiago_viaggi_02
+2026-05-08 16:33:17,162 | INFO | internal_processor | Internal total guardado: 22 registros
+2026-05-08 16:33:17,163 | INFO | internal_processor | Internal filtrado guardado: 21 registros
+2026-05-08 16:33:17,164 | INFO | processor | bounce-stats-tn270lw647294-2026-05-08-01-32-23.csv procesado
+2026-05-08 16:33:17,168 | INFO | internal_processor | Internal total guardado: 23 registros
+2026-05-08 16:33:17,171 | INFO | internal_processor | Internal filtrado guardado: 22 registros
+2026-05-08 16:33:17,171 | INFO | processor | bounce-stats-vo8361brzc5ec-2026-05-08-01-32-50.csv procesado
+2026-05-08 16:33:17,174 | INFO | internal_processor | No hay registros INTERNAL
+2026-05-08 16:33:17,174 | INFO | processor | bounce-stats-mh10053z1f743-2026-05-08-01-32-12.csv procesado
+2026-05-08 16:33:17,177 | INFO | internal_processor | No hay registros INTERNAL
+2026-05-08 16:33:17,178 | INFO | processor | bounce-stats-cf861ltbtgc31-2026-05-08-01-10-51.csv procesado
+2026-05-08 16:33:17,183 | INFO | internal_processor | Internal total guardado: 23 registros
+2026-05-08 16:33:17,185 | INFO | internal_processor | Internal filtrado guardado: 22 registros
+2026-05-08 16:33:17,185 | INFO | processor | bounce-stats-kl5826dqyg4f7-2026-05-08-01-31-43.csv procesado
+2026-05-08 16:33:17,186 | INFO | root | Procesando SantaMaria_01
+2026-05-08 16:33:17,186 | INFO | root | Procesando SantaMaria_02
+2026-05-08 16:33:17,186 | INFO | root | Procesando SantaMaria_tour_01
+2026-05-08 16:33:17,190 | INFO | internal_processor | Internal total guardado: 7 registros
+2026-05-08 16:33:17,192 | INFO | internal_processor | Internal filtrado guardado: 7 registros
+2026-05-08 16:33:17,192 | INFO | processor | bounce-stats-ee58774dbgac1-2026-05-08-01-27-39.csv procesado
+2026-05-08 16:33:17,210 | INFO | internal_processor | Internal total guardado: 215 registros
+2026-05-08 16:33:17,214 | INFO | internal_processor | Internal filtrado guardado: 201 registros
+2026-05-08 16:33:17,215 | INFO | processor | bounce-stats-wt961ela177f3-2026-05-08-01-27-31.csv procesado
+2026-05-08 16:33:17,234 | INFO | internal_processor | Internal total guardado: 218 registros
+2026-05-08 16:33:17,237 | INFO | internal_processor | Internal filtrado guardado: 204 registros
+2026-05-08 16:33:17,237 | INFO | processor | bounce-stats-wo486jowt5aa3-2026-05-08-01-27-14.csv procesado
+2026-05-08 16:33:17,245 | INFO | internal_processor | Internal total guardado: 218 registros
+2026-05-08 16:33:17,248 | INFO | internal_processor | Internal filtrado guardado: 204 registros
+2026-05-08 16:33:17,248 | INFO | processor | bounce-stats-lh2183c397310-2026-05-08-01-27-25.csv procesado
+2026-05-08 16:33:17,249 | INFO | root | Procesando SantaMaria_tour_02
+2026-05-08 16:33:17,249 | INFO | root | Proceso completado
+2026-05-08 17:00:16,066 | WARNING | root | Programa detenido por el usuario
+2026-05-08 17:10:34,580 | INFO | internal_processor | Sin INTERNAL filtrados
+2026-05-08 17:10:34,589 | INFO | internal_processor | INTERNAL OK: 32
+2026-05-08 17:10:34,598 | INFO | internal_processor | INTERNAL OK: 32
+2026-05-08 17:10:34,601 | INFO | internal_processor | Sin registros INTERNAL
+2026-05-08 17:10:34,608 | INFO | internal_processor | INTERNAL OK: 20
+2026-05-08 17:10:34,615 | INFO | internal_processor | INTERNAL OK: 22
+2026-05-08 17:10:34,623 | INFO | internal_processor | INTERNAL OK: 22
+2026-05-08 17:10:34,626 | INFO | internal_processor | Sin registros INTERNAL
+2026-05-08 17:10:34,632 | INFO | internal_processor | INTERNAL OK: 21
+2026-05-08 17:10:34,639 | INFO | internal_processor | INTERNAL OK: 22
+2026-05-08 17:10:34,643 | INFO | internal_processor | Sin registros INTERNAL
+2026-05-08 17:10:34,645 | INFO | internal_processor | Sin registros INTERNAL
+2026-05-08 17:10:34,652 | INFO | internal_processor | INTERNAL OK: 22
+2026-05-08 17:10:34,661 | INFO | internal_processor | INTERNAL OK: 7
+2026-05-08 17:10:34,684 | INFO | internal_processor | INTERNAL OK: 201
+2026-05-08 17:10:34,704 | INFO | internal_processor | INTERNAL OK: 204
+2026-05-08 17:10:34,714 | INFO | internal_processor | INTERNAL OK: 204
+2026-05-08 17:10:34,717 | INFO | internal_processor | Sin registros INTERNAL
+2026-05-08 17:10:34,720 | INFO | internal_processor | Sin registros INTERNAL
+2026-05-08 18:00:55 | INFO | Verificando y creando estructura de carpetas...

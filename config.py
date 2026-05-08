@@ -1,16 +1,17 @@
+# config.py
 from pathlib import Path
 
-BASE_PATH = Path("/Users/mariaclara/Desktop/Proyectos/CONSOLAS_CLIKALO")
+BASE_PATH = Path("/Users/mariaclara/Desktop/Proyectos/CONSOLAS_CLIKALOWEB")
 
 CONSOLAS = [
-    "ValenciaVisit_01",
-    "ValenciaVisit_02",
-    "Mistral_01",
-    "Mistral_02",
-    "Leaders",
-    "SisiTariffe_IOL",
-    "SisiTariffe_Telecom",
-    "SisiTariffe_Tiscali"
+    "CompostelaTour_01",
+    "CompostelaTour_02",
+    "Santiago_viaggi_01",
+    "Santiago_viaggi_02",
+    "SantaMaria_01",
+    "SantaMaria_02",
+    "SantaMaria_tour_01",
+    "SantaMaria_tour_02"
 ]
 
 EXPECTED_COLUMNS = ['Email', 'Bounce type', 'Message', 'Date added']
